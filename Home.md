@@ -28,7 +28,7 @@ Instructions for booting the rms-documentation-service using Git Bash:
 ```
 # Documentation
 To configure the rms-documentation-service to recognize any additional
-services that are created in the future, you will need a Swagger config class.
+services that are created in the future, you will need a Swagger config class. Samples of these can be found in rms-employee-service and rms-campus-service
 
 
 **Created: 6/19/2020** <br>
